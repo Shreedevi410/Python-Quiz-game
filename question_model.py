@@ -3,4 +3,3 @@ class Question:
         self.question = q_question;
         self.answer = q_answer;
 
-    def
